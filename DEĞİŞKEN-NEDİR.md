@@ -83,6 +83,16 @@ int yas = 28;
 
 
 
+# var Keywordü
+```
+int yaş = 42; 
+object boxedYaş = yaş;
+Console.WriteLine(yaş * 5);
+```
+* var bir keyworddür.
+* Türünü bilmediğimiz değişkenlerde kullanım yapabiliriz.
+* var y = 38; Bu örnekte var int türüne büründü adeta bükalemün mantığı.
+* Türünü bildiğmiz değişkenlerde kullanım yaparsak bu bize azda olsa maliyet açısından zarar verir maliyeti arttırır. 
 
 
 
