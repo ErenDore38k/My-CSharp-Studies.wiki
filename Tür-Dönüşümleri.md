@@ -121,6 +121,16 @@ Console.WriteLine(i);
 * Yanlış olduğunu göstermek ifade etmek adına da false = 0 kullanırız.
 
 
+# Tür Dönüşümlerinde İstisna
+
+```
+
+int t = 1;
+bool c = convert.toboolean(t);
+Console.WriteLine(c);
+```
+* Tür dönüşümlerinde dönüştürülecek türün hedef türe uygun olması gerekiyordu.
+* Bir istisna var normalde 1 -> true  0 -> false eşit olması ve geri kalanın mümkün olmaması gerekmekteydi burada 0'ın dışındaki tümm değerler true olarak kabul edilmesi bir istisnadır
 
 
 
