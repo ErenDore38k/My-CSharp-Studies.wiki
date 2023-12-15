@@ -36,7 +36,7 @@ int x = 3;
 
 int sayı = 1_000_000; 
 ```
-* Değişken nedir hakkında daha fazla kod örneği görmek için [DegiskenTanimlamaOrnegi](https://github.com/ErenDore38k//My-CSharp-Studies//blob//master//DegiskenTanimlama//DegiskenTanimlamaOrnegi//Program.cs) den bakabilirsiniz.
+* Değişken nedir hakkında daha fazla kod örneği görmek için [DegiskenTanimlamaOrnegi](https://github.com//ErenDore38k//My-CSharp-Studies//blob//master//DegiskenTanimlama//DegiskenTanimlamaOrnegi//Program.cs) den bakabilirsiniz.
 
 
 
