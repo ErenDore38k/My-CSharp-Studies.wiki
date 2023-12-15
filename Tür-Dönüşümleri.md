@@ -60,7 +60,17 @@ bilinçsiz tür dönüşümü deriz.
 * Bilinçsiz tür dönüşümü hakkında daha fazla örnek görmek için [TürDönüsümleri5](https://github.com//ErenDore38k//My-CSharp-Studies//blob//master//TurDonusumleri//TürDönüsümleri5//Program.cs) den bakabilirsiniz.
 
 
+# Bilinçli Tür Dönüşümü
+```
+int xx = 3000;
+short yy = (short)xx;
+```
+* Yukarıda yapmış olduğum örnek bilinçli tür dönüşümüne örnek verme amacıyla yapılmıştır.
+* Bilinçli türdeki mantık bilinçsizdekine göre tam tersidir bilinçli de değer aralığı daha küçük/az olana yolluyoruz.
+* Ama burda sorumluluk bize ait çünkü bu dönüşümü yaparken veri kaybı yaşama ihtimalimiz var bu yüzden mesuliyet bize yani developer'a ait.
+* Herhangi bir veri kaybı olması sorumluluğunu göz önüne alarak yaptığımızdan dolayı bilinçli diyorız. 
 
+* Bilinçli tür dönüşümüne dair daha fazla örnek için [TürDönüsümleri6](https://github.com//ErenDore38k//My-CSharp-Studies//blob//master//TurDonusumleri//TürDönüsümleri6//Program.cs) den bakabilirsiniz.
 
 
 
