@@ -46,6 +46,18 @@ Console.WriteLine(tt1);
 
 
 
+# Bilinçsiz Tür Dönüşümü
+* Bir sayısal türün kendisinden daha geniş (büyük) aralıktaki bir başka sayısal türe atanması bilinçsiz tür dönüşümüdür.
+```
+int aa = 300;
+float f = aa;
+```
+* Yukarıda yapmış olduğum örnek bilinçsiz tür dönüşümüne örnektir. Çünkü Float'ın değer aralığı int dan daha geniştir.
+* Burada developer ın iradesi söz konusu değildir bizim sorumluluk alanımıza girmiyor.
+* Çünkü burada float int dan gelen değeri her türlü karşılama yapabilir yani burada %100 oran/güvence var ve hiç veri kaybı riski yok bu sebepten ötürü
+bilinçsiz tür dönüşümü deriz.
+
+* Bilinçsiz tür dönüşümü hakkında daha fazla örnek görmek için [TürDönüsümleri5](https://github.com//ErenDore38k//My-CSharp-Studies//blob//master//TurDonusumleri//TürDönüsümleri5//Program.cs) den bakabilirsiniz.
 
 
 
