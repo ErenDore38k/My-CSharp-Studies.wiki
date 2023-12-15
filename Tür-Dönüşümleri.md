@@ -89,3 +89,39 @@ short yy = (short)xx;
 
 
 
+
+
+# unchecked
+```
+﻿
+unchecked
+{
+    int ar = 1200;
+    byte br = (byte)ar;
+    Console.WriteLine(br);
+}
+```
+* Unchecked ile veri kaybını göz arde ederek çalışmaya devam eder yani veri kaybı olması çalışma durumunu etkilemez.
+* Normal bir kod bloğu default(varsayılan) olarak unchecked dir.
+* Bilinçsiz tür dönüşümündeki mantık bir sayısal değerin kendisinden daha geniş bir aralığa dönüştürmektedir ve burada bizim herhangi bir sorumluluğumuz
+olmayacağı için bilinçsiz tür dönüşümü olmuş olacaktır. 
+* Bilinçsiz tür dönüşümünde herhangi bir veri kaybı yaşanmaz. 
+* Bilinçi tür dönüşümünde ise sayısal değer kendisinden daha küçük daha dar bir aralığa sığdırılmaya dönüştürülmeye çalışılmaktadır.
+* Bilinçli tür dönüşümünde sorumluluk bizdedir kendi irademizle yaparız. Veri kaybı yaşama ihtimalimiz vardır ama illaki yaşayacağız diye bir kural da 
+yoktur.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
