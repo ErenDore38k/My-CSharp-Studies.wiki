@@ -17,3 +17,21 @@ Console.WriteLine(x2 * 5);
 * Tür dönüşümü hakkında daha fazla örnek görmek için [TürDönüsümleri](https://github.com//ErenDore38k//My-CSharp-Studies//blob//master//TurDonusumleri//TürDönüsümleri//Program.cs) den bakabilirsiniz.
 
 
+# Tür Dönüşümü Örnek 
+```
+string no = " 125";
+int no1 = int.Parse(no);
+Console.WriteLine(no1 * 6);
+```
+
+
+
+
+
+
+
+
+
+
+
+
