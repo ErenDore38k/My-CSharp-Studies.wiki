@@ -130,7 +130,28 @@ bool c = convert.toboolean(t);
 Console.WriteLine(c);
 ```
 * Tür dönüşümlerinde dönüştürülecek türün hedef türe uygun olması gerekiyordu.
-* Bir istisna var normalde 1 -> true  0 -> false eşit olması ve geri kalanın mümkün olmaması gerekmekteydi burada 0'ın dışındaki tümm değerler true olarak kabul edilmesi bir istisnadır
+* Bir istisna var normalde 1 -> true  0 -> false eşit olması ve geri kalanın mümkün olmaması gerekmekteydi burada 0'ın dışındaki tümm değerler true olarak kabul edilmesi bir istisnadır.
+
+
+
+# char Türünün Sayısal Türe Dönüştürülmesi | ASCII
+```
+char a = 'a';
+int _a = (int)a;
+Console.WriteLine(_a);
+```
+
+
+# Sayısal Türlerin char Türüne Dönüştürülmesi
+```
+
+int num = 111;
+Console.WriteLine((char)num);
+```
+
+
+
+
 
 
 
