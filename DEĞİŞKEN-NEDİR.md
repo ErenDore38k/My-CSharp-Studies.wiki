@@ -57,3 +57,41 @@ const int a = 38;
 * Yukarıdaki örnekte int a değişkenine verilen 38 değeri sabittir değiştirilemez.
 
 
+
+# Derin Kopyalama (Copy) 
+
+```
+int p = 5;
+int h = p;
+p = p * 5;
+Console.WriteLine(p);
+Console.WriteLine(h);
+```
+* Yukarıda ki kod bloğunda  yapmış olduğum deep Copy yani derin kopyalama yöntemi olmuş oluyor.
+
+# Boxing
+
+```
+int yas = 28;
+```
+* Yukarıdaki  kod satırı, "yaş" adlı bir tamsayı değişkeni oluşturur ve ona 28 değerini atar.
+
+
+# Cast Operatörü 
+* Boxing edilmiş bir veriyi kendi türünde elde etmemizi sağlayan bir operatördür.
+* () Cast öperatörünün şekilsel hali. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
