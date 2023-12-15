@@ -36,7 +36,13 @@ Console.WriteLine((number1 * 2));
 * Yukarıda yapmış olduğum örnek metinsel bir sayının int türüne çevrişip üzerinde aritmetik işlem yapmamı sağlamıştır.
 
 
-
+# Convert Fonksiyon Örneği
+```
+string tt = " 155";
+int tt1 = Convert.ToInt32(tt);
+Convert.ToInt32(tt1 + 36 - 25 - 35);
+Console.WriteLine(tt1);
+```
 
 
 
