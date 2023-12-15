@@ -110,7 +110,15 @@ olmayacağı için bilinçsiz tür dönüşümü olmuş olacaktır.
 * Bilinçli tür dönüşümünde sorumluluk bizdedir kendi irademizle yaparız. Veri kaybı yaşama ihtimalimiz vardır ama illaki yaşayacağız diye bir kural da 
 yoktur.
 
-
+# Bool Türünün Sayısal Türe Dönüştürülmesi
+```
+bool b = true;
+int i = Convert.ToInt32(b);
+Console.WriteLine(i);
+```
+* Elimizdeki mantıksal bir değeri herhangi bir sayısal değere convert ederek ilgili değerin mantıksal karşılığını elde edebiliriz. 
+* Bool da bir değerin doğru(True) olduğunu göstermek adına True = 1 kullanırız.
+* Yanlış olduğunu göstermek ifade etmek adına da false = 0 kullanırız.
 
 
 
