@@ -1,1 +1,0 @@
-# Operatör kullamıım
