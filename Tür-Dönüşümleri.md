@@ -19,10 +19,25 @@ Console.WriteLine(x2 * 5);
 
 # Tür Dönüşümü Örnek 
 ```
-string no = " 125";
-int no1 = int.Parse(no);
-Console.WriteLine(no1 * 6);
+string basharf = "e";
+char harf = Convert.ToChar(basharf);
+Console.WriteLine(harf);
 ```
+
+
+
+
+# Tür Dönüşümü Örnek2
+```
+string number = " 1905";
+int number1 = int.Parse(number);
+Console.WriteLine((number1 * 2));
+```
+* Yukarıda yapmış olduğum örnek metinsel bir sayının int türüne çevrişip üzerinde aritmetik işlem yapmamı sağlamıştır.
+
+
+
+
 
 
 
